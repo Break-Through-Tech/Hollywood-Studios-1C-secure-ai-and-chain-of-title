@@ -10,7 +10,7 @@
 
 | Name             | GitHub Handle | Contribution                                                             |
 |------------------|---------------|--------------------------------------------------------------------------|
-| Betul Gurkan     | @taylornguyen | Data exploration, visualization, overall project coordination            |
+| Betul Gurkan     | @betulg0 | Data exploration, visualization, overall project coordination            |
 | Sreya Gudipati   | @SSriya17     | Data collection, exploratory data analysis (EDA), dataset documentation  |
 | Srijana Shretha  | @Srijana-gits  | Data preprocessing, feature engineering, data validation                 |
 | Zaer Bin Zaqy    | @zayeihr      | Model selection, hyperparameter tuning, model training and optimization  |
