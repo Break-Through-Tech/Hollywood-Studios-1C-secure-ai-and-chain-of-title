@@ -242,7 +242,7 @@ The main areas of implementation include:
 
 | Component | Description |
 |---|---|
-| Google Colab Notebook | Supports dataset exploration, data preparation, preprocessing, and model development. |
+| Google Colab Notebook | Contains the team's Google Colab link and provides access to the dataset exploration, preprocessing, data validation, exploratory data analysis, and model development workflow. |
 | IMDb Dataset Processing | Supports collection and preparation of film information for analysis and modeling. |
 | TMDB Data Cleaning | Identifies placeholder records and removes invalid data before model evaluation. |
 | Classification Model | Predicts whether a film's worldwide gross exceeds its budget. |
