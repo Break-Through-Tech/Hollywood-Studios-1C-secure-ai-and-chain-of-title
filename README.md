@@ -17,7 +17,7 @@ All four team members contributed collaboratively and shared responsibilities th
 |---|---|---|
 | Betul Gurkan | [@betul0](https://github.com/betul0) | Data exploration, visualization, overall project coordination, and collaborative contributions across application development, coding, datasets, and presentation development. |
 | Sreya Gudipati | [@SSriya17](https://github.com/SSriya17) | Data collection, exploratory data analysis (EDA), dataset documentation, application development and coding, and project coordination. Also helped lead the project, organize team progress, and bring the different technical components together. |
-| Srijana Shrestha | [@Sriyana-gits](https://github.com/Sriyana-gits) | Data preprocessing, feature engineering, data validation, and collaborative contributions across application development, Google Colab, datasets, and presentation development. |
+| Srijana Shrestha | [@Srijana-gits](https://github.com/Srijana-gits) | Data preprocessing, feature engineering, data validation, and collaborative contributions across application development, Google Colab, datasets, and presentation development. |
 | Zaer Bin Zaqy | [@zayeihr](https://github.com/zayeihr) | Model selection, hyperparameter tuning, model training and optimization, and collaborative contributions across application development, datasets, analysis, and presentation development. |
 
 Although we had individual areas of focus, responsibilities were shared throughout the project. Everyone contributed to the coding, application development, dataset preparation, Google Colab work, research, analysis, and final presentation. Sreya also took on additional project-lead responsibilities while remaining actively involved in the technical implementation.
